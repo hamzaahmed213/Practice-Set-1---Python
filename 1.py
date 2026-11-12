@@ -1,6 +1,7 @@
-# Read a File ⭐
+	# Print the multiplication table of a number up to 10.
 
-with open("text.txt", "r") as file:
-    data = file.read()
+a = int(input("Enter"))
 
-print(data)
+for i in range(1,11):
+    print(f"{a}x{i}={a*i}")
+

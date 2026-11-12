@@ -1,10 +1,12 @@
-# Count Lines, Words & Characters ⭐
+# Count the number of vowels in a given string.
 
-with open("text.txt", "r") as file:
-    data = file.read()
+string = "programming"
+temp = ""
+count=0
 
-character = len(data)
-words = len(data.split())
-lines = len(data.splitlines())
+for i in range (len(string)):
+    if string[i] in "aeiou":
+        count+=1
+        temp = temp+ string[i]
 
-print(f"Character:{character}\nWords:{words}\nLines:{lines}")
+print(count,temp)
